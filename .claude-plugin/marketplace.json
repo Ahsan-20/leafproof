@@ -1,0 +1,12 @@
+{
+  "name": "leafproof",
+  "description": "Convert scanned books to citable Markdown, with page review by Claude.",
+  "owner": { "name": "Ahsanullah" },
+  "plugins": [
+    {
+      "name": "leafproof",
+      "source": "./plugins/leafproof",
+      "description": "Reviews the pages leafproof is unsure about and builds the finished book."
+    }
+  ]
+}

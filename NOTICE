@@ -1,0 +1,15 @@
+leafproof
+Copyright 2026 Ahsanullah
+
+This project does not contain model weights. `leafproof setup` downloads these from their publishers:
+  PaddleOCR-VL-1.6, PP-OCRv6 and PP-DocLayout_plus-L, by PaddlePaddle, Apache License 2.0
+and runs PaddlePaddle's vLLM server image. Tesseract OCR (Apache License 2.0) is installed separately.
+
+The logos in the diagram are from Simple Icons (CC0) and are trademarks of their owners. Their use does not mean that
+these companies endorse this project.
+
+The word frequencies used to resolve hyphens come from the wordfreq package (data: CC BY-SA 4.0).
+
+The example book in examples/ and tests/ is William Strunk Jr., "The Elements of Style" (Harcourt, Brace and
+Company, New York, 1920), in the public domain in the United States. Scan: Cornell University Library, through the
+Internet Archive, https://archive.org/details/cu31924014450716

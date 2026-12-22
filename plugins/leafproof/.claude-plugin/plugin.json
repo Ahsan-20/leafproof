@@ -1,0 +1,10 @@
+{
+  "name": "leafproof",
+  "version": "0.1.0",
+  "description": "Convert scanned books to citable Markdown: Claude sets up the book and reviews only the pages the local pipeline is unsure about.",
+  "author": { "name": "Ahsanullah", "url": "https://github.com/Ahsan-20" },
+  "homepage": "https://github.com/Ahsan-20/leafproof",
+  "repository": "https://github.com/Ahsan-20/leafproof",
+  "license": "Apache-2.0",
+  "keywords": ["pdf", "markdown", "ocr", "books", "rag"]
+}

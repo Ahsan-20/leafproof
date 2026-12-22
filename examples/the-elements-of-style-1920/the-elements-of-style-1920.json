@@ -1,0 +1,460 @@
+{
+  "title": "The Elements of Style",
+  "author": "William Strunk, Jr.",
+  "edition": "Unknown Edition",
+  "total_pages": 54,
+  "primary_topics": [
+    "English usage",
+    "Principles of composition",
+    "Punctuation",
+    "Commonly misused words",
+    "Spelling"
+  ],
+  "tags": [
+    "English_Language",
+    "Style_Guide",
+    "Composition",
+    "Strunk",
+    "1920_Edition"
+  ],
+  "pages": [
+    {
+      "file_marker": 1,
+      "book_page": "Frontmatter"
+    },
+    {
+      "file_marker": 3,
+      "book_page": "Frontmatter"
+    },
+    {
+      "file_marker": 4,
+      "book_page": "Frontmatter"
+    },
+    {
+      "file_marker": 5,
+      "book_page": "3"
+    },
+    {
+      "file_marker": 6,
+      "book_page": "4"
+    },
+    {
+      "file_marker": 7,
+      "book_page": "5"
+    },
+    {
+      "file_marker": 8,
+      "book_page": "6"
+    },
+    {
+      "file_marker": 9,
+      "book_page": "7"
+    },
+    {
+      "file_marker": 10,
+      "book_page": "8"
+    },
+    {
+      "file_marker": 11,
+      "book_page": "9"
+    },
+    {
+      "file_marker": 12,
+      "book_page": "10"
+    },
+    {
+      "file_marker": 13,
+      "book_page": "11"
+    },
+    {
+      "file_marker": 14,
+      "book_page": "12"
+    },
+    {
+      "file_marker": 15,
+      "book_page": "13"
+    },
+    {
+      "file_marker": 16,
+      "book_page": "14"
+    },
+    {
+      "file_marker": 17,
+      "book_page": "15"
+    },
+    {
+      "file_marker": 18,
+      "book_page": "16"
+    },
+    {
+      "file_marker": 19,
+      "book_page": "17"
+    },
+    {
+      "file_marker": 20,
+      "book_page": "18"
+    },
+    {
+      "file_marker": 21,
+      "book_page": "19"
+    },
+    {
+      "file_marker": 22,
+      "book_page": "20"
+    },
+    {
+      "file_marker": 23,
+      "book_page": "21"
+    },
+    {
+      "file_marker": 24,
+      "book_page": "22"
+    },
+    {
+      "file_marker": 25,
+      "book_page": "23"
+    },
+    {
+      "file_marker": 26,
+      "book_page": "24"
+    },
+    {
+      "file_marker": 27,
+      "book_page": "25"
+    },
+    {
+      "file_marker": 28,
+      "book_page": "26"
+    },
+    {
+      "file_marker": 29,
+      "book_page": "27"
+    },
+    {
+      "file_marker": 30,
+      "book_page": "28"
+    },
+    {
+      "file_marker": 31,
+      "book_page": "29"
+    },
+    {
+      "file_marker": 32,
+      "book_page": "30"
+    },
+    {
+      "file_marker": 33,
+      "book_page": "31"
+    },
+    {
+      "file_marker": 34,
+      "book_page": "32"
+    },
+    {
+      "file_marker": 35,
+      "book_page": "33"
+    },
+    {
+      "file_marker": 36,
+      "book_page": "34"
+    },
+    {
+      "file_marker": 37,
+      "book_page": "35"
+    },
+    {
+      "file_marker": 38,
+      "book_page": "36"
+    },
+    {
+      "file_marker": 39,
+      "book_page": "37"
+    },
+    {
+      "file_marker": 40,
+      "book_page": "38"
+    },
+    {
+      "file_marker": 41,
+      "book_page": "39"
+    },
+    {
+      "file_marker": 42,
+      "book_page": "40"
+    },
+    {
+      "file_marker": 43,
+      "book_page": "41"
+    },
+    {
+      "file_marker": 44,
+      "book_page": "42"
+    },
+    {
+      "file_marker": 45,
+      "book_page": "43"
+    },
+    {
+      "file_marker": 46,
+      "book_page": "44"
+    },
+    {
+      "file_marker": 47,
+      "book_page": "45"
+    },
+    {
+      "file_marker": 48,
+      "book_page": "46"
+    },
+    {
+      "file_marker": 49,
+      "book_page": "47"
+    },
+    {
+      "file_marker": 50,
+      "book_page": "48"
+    },
+    {
+      "file_marker": 51,
+      "book_page": "49"
+    },
+    {
+      "file_marker": 52,
+      "book_page": "50"
+    },
+    {
+      "file_marker": 53,
+      "book_page": "51"
+    },
+    {
+      "file_marker": 54,
+      "book_page": "52"
+    }
+  ],
+  "headings": [
+    {
+      "id": "title",
+      "title": "The Elements of Style",
+      "level": 1,
+      "file_marker": null,
+      "book_page": null
+    },
+    {
+      "id": "title-2",
+      "title": "The Elements of Style",
+      "level": 1,
+      "file_marker": 3,
+      "book_page": "Frontmatter"
+    },
+    {
+      "id": "contents",
+      "title": "Table of Contents",
+      "level": 2,
+      "file_marker": 5,
+      "book_page": "3"
+    },
+    {
+      "id": "ch-1",
+      "title": "I. Introductory",
+      "level": 2,
+      "file_marker": 7,
+      "book_page": "5"
+    },
+    {
+      "id": "ch-2",
+      "title": "II. Elementary Rules of Usage",
+      "level": 2,
+      "file_marker": 9,
+      "book_page": "7"
+    },
+    {
+      "id": "sec2-1",
+      "title": "1. Form the possessive singular of nouns by adding ’s.",
+      "level": 3,
+      "file_marker": 9,
+      "book_page": "7"
+    },
+    {
+      "id": "sec2-2",
+      "title": "2. In a series of three or more terms with a single conjunction, use a comma after each term except the last",
+      "level": 3,
+      "file_marker": 9,
+      "book_page": "7"
+    },
+    {
+      "id": "sec2-3",
+      "title": "3. Enclose parenthetic expressions between commas.",
+      "level": 3,
+      "file_marker": 10,
+      "book_page": "8"
+    },
+    {
+      "id": "sec2-4",
+      "title": "4. Place a comma before a conjunction introducing a co-ordinate clause",
+      "level": 3,
+      "file_marker": 12,
+      "book_page": "10"
+    },
+    {
+      "id": "sec2-5",
+      "title": "5. Do not join independent clauses by a comma.",
+      "level": 3,
+      "file_marker": 13,
+      "book_page": "11"
+    },
+    {
+      "id": "sec2-6",
+      "title": "6. Do not break sentences in two",
+      "level": 3,
+      "file_marker": 14,
+      "book_page": "12"
+    },
+    {
+      "id": "sec2-7",
+      "title": "7. A participial phrase at the beginning of a sentence must refer to the grammatical subject",
+      "level": 3,
+      "file_marker": 15,
+      "book_page": "13"
+    },
+    {
+      "id": "ch-3",
+      "title": "III. Elementary Principles of Composition",
+      "level": 2,
+      "file_marker": 17,
+      "book_page": "15"
+    },
+    {
+      "id": "sec3-1",
+      "title": "8. Make the paragraph the unit of composition: one paragraph to each topic",
+      "level": 3,
+      "file_marker": 17,
+      "book_page": "15"
+    },
+    {
+      "id": "sec3-2",
+      "title": "9. As a rule, begin each paragraph with a topic sentence; end it in conformity with the beginning",
+      "level": 3,
+      "file_marker": 19,
+      "book_page": "17"
+    },
+    {
+      "id": "sec3-3",
+      "title": "10. Use the active voice.",
+      "level": 3,
+      "file_marker": 21,
+      "book_page": "19"
+    },
+    {
+      "id": "sec3-4",
+      "title": "11. Put statements in positive form.",
+      "level": 3,
+      "file_marker": 23,
+      "book_page": "21"
+    },
+    {
+      "id": "sec3-5",
+      "title": "12. Use definite, specific, concrete language",
+      "level": 3,
+      "file_marker": 24,
+      "book_page": "22"
+    },
+    {
+      "id": "sec3-6",
+      "title": "13. Omit needless words.",
+      "level": 3,
+      "file_marker": 26,
+      "book_page": "24"
+    },
+    {
+      "id": "sec3-7",
+      "title": "14. Avoid a succession of loose sentences",
+      "level": 3,
+      "file_marker": 27,
+      "book_page": "25"
+    },
+    {
+      "id": "sec3-8",
+      "title": "15. Express co-ordinate ideas in similar form.",
+      "level": 3,
+      "file_marker": 28,
+      "book_page": "26"
+    },
+    {
+      "id": "sec3-9",
+      "title": "16. Keep related words together.",
+      "level": 3,
+      "file_marker": 30,
+      "book_page": "28"
+    },
+    {
+      "id": "sec3-10",
+      "title": "17. In summaries, keep to one tense.",
+      "level": 3,
+      "file_marker": 31,
+      "book_page": "29"
+    },
+    {
+      "id": "sec3-11",
+      "title": "18. Place the emphatic words of a sentence at the end.",
+      "level": 3,
+      "file_marker": 33,
+      "book_page": "31"
+    },
+    {
+      "id": "ch-4",
+      "title": "IV. A Few Matters of Form",
+      "level": 2,
+      "file_marker": 35,
+      "book_page": "33"
+    },
+    {
+      "id": "ch-5",
+      "title": "V. Words and Expressions Commonly Misused",
+      "level": 2,
+      "file_marker": 38,
+      "book_page": "36"
+    },
+    {
+      "id": "ch-6",
+      "title": "VI. Spelling",
+      "level": 2,
+      "file_marker": 50,
+      "book_page": "48"
+    },
+    {
+      "id": "ch-7",
+      "title": "VII. Exercises on Chapters II and III",
+      "level": 2,
+      "file_marker": 52,
+      "book_page": "50"
+    },
+    {
+      "id": "sec7-1",
+      "title": "I. Punctuate:",
+      "level": 3,
+      "file_marker": 52,
+      "book_page": "50"
+    },
+    {
+      "id": "sec7-2",
+      "title": "II. Explain the difference in meaning:",
+      "level": 3,
+      "file_marker": 52,
+      "book_page": "50"
+    },
+    {
+      "id": "sec7-3",
+      "title": "III. Explain and correct the errors in punctuation:",
+      "level": 3,
+      "file_marker": 53,
+      "book_page": "51"
+    },
+    {
+      "id": "sec7-4",
+      "title": "IV. Point out and correct the faults in the following sentences:",
+      "level": 3,
+      "file_marker": 53,
+      "book_page": "51"
+    }
+  ]
+}

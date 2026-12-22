@@ -1,0 +1,4 @@
+gpu-memory-utilization: 0.8
+max-num-seqs: 16
+max-model-len: 8192
+enforce-eager: true
