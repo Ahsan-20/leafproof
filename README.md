@@ -2,6 +2,7 @@
 
 PDF to Markdown for scanned books, with page numbers you can cite.
 
+[![tests](https://github.com/Ahsan-20/leafproof/actions/workflows/test.yml/badge.svg)](https://github.com/Ahsan-20/leafproof/actions/workflows/test.yml)
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
 leafproof reads the PDF of a scanned book on your own computer and writes it as one clean Markdown file. Every page keeps its page number, so you can check any quote against the scan. The contents and the footnotes are linked.
@@ -127,17 +128,18 @@ In especial the expression the fact that should be revised out of every sentence
 | the fact that I had arrived | my arrival |
 ```
 
-The whole book, converted on a laptop with an RTX 4060:
+The whole book, converted with one command on a laptop with an RTX 4060:
 
 | Measure | Result |
 |---|---|
 | Pages | 58 |
-| Reading | about 9 minutes |
-| Pages flagged for review | 32 |
-| Cost of the review with Claude Sonnet | about $2.70 |
+| Reading | about 5 minutes |
+| Reading, review and build | about 10 minutes |
+| Pages reviewed by Claude | 48 |
+| Claude Sonnet, at API prices | about $2 |
 | Linked contents entries | 25 of 25 |
 
-This book prints many examples side by side, so a lot of pages were flagged. Plain prose needs less review.
+This book prints many examples side by side, so most pages were reviewed. Plain prose needs less.
 
 ## Commands
 
